@@ -1,0 +1,23 @@
+ALGORITHM factorial_calculation
+VAR
+    i : INTEGER;
+    n : INTEGER;
+    factorial : INTEGER := 1;
+BEGIN
+    Write("Enter a number:")
+    Read(n)
+
+    FOR i FROM 1 TO n STEP 1 DO
+        factorial := factorial * i
+    END_FOR
+
+    Write("Factorial of", n, "is:", factorial)
+END
+
+///////////////////
+
+product := 1;
+FOR i FROM 2 TO 10 STEP 2 DO
+    product := product * i
+END_FOR
+Write(product)

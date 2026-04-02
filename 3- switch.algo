@@ -1,0 +1,24 @@
+ALGORITHM menu_choice
+VAR
+    n : INTEGER;
+BEGIN
+    Write("Enter a number between 1 and 3:")
+    Read(n)
+
+    SWITCH (n) DO
+        CASE 1 :
+            Write("You selected Pizza")
+            BREAK;
+
+        CASE 2 :
+            Write("You selected Burger")
+            BREAK;
+
+        CASE 3 :
+            Write("You selected Pasta")
+            BREAK;
+
+        DEFAULT :
+            Write("Invalid choice")
+    END_SWITCH
+END

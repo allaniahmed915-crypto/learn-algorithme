@@ -1,0 +1,15 @@
+ALGORITHM iterative_while_subtract
+VAR
+    n : INTEGER;
+    count : INTEGER := 0;
+BEGIN
+    Write("Enter a number:")
+    Read(n)
+
+    WHILE (n >= 3) DO
+        n := n - 3
+        count := count + 1
+    END_WHILE
+
+    Write("We can subtract 3 exactly", count, "times")
+END

@@ -1,0 +1,11 @@
+ALGORITHM positive_number_input
+VAR
+    number : INTEGER;
+BEGIN
+    REPEAT
+        Write("Enter a positive number:")
+        Read(number)
+    UNTIL (number > 0)
+
+    Write("You entered:", number)
+END

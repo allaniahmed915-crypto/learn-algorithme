@@ -1,0 +1,33 @@
+result := "fail";
+IF (score >= 10) THEN
+   result := "pass";
+END_IF
+
+IF (score >= 10) THEN
+   result := "pass";
+ELSE
+   result := "fail";
+END_IF
+
+
+/////////////////////////////////
+
+
+ALGORITHM pass_check
+VAR
+    score : INTEGER;
+    result : STRING;
+BEGIN
+    Write("Enter your score:")
+    Read(score)
+
+    IF (score < 5) THEN
+        result := "Fail";
+    ELSE_IF (score < 10) THEN
+        result := "Pass";
+    ELSE
+        result := "Pass with distinction";
+    END_IF
+
+    Write("Result is:", result)
+END

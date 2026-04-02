@@ -1,0 +1,19 @@
+algorithm sum 
+VAR
+	num1,num2 : INTEGER;
+	sum,mins,multiply : INTEGER;
+    div : FLOAT; /*double/*
+begin
+	READ(num1)
+	READ(num2)
+	sum:=num1+num2;
+	mins:=num1-num2;
+	multiply:=num1*num2;
+	div:=num1/num2;
+	Write ("voici la somme de ",num1,"et",num2,":", sum);
+	Write ("voici la mins de ",num1,"et",num2,":", min);
+	Write ("voici la multiply de ",num1,"et",num2,":", multiply);
+	Write ("voici la div de ",num1,"et",num2,":", div);
+
+	
+	

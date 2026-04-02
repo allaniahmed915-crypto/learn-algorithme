@@ -1,0 +1,18 @@
+ALGORITHM cafeteria_menu
+VAR
+    day : INTEGER; // 1=Monday, 2=Tuesday, ...
+BEGIN
+    Write("Enter day number (1=Mon ... 7=Sun):")
+    Read(day)
+
+    SWITCH (day) DO
+        CASE 1 : Write("Menu: Pasta"); BREAK;
+        CASE 2 : Write("Menu: Chicken"); BREAK;
+        CASE 3 : Write("Menu: Fish"); BREAK;
+        CASE 4 : Write("Menu: Vegetarian"); BREAK;
+        CASE 5 : Write("Menu: Pizza"); BREAK;
+        CASE 6 : Write("Menu: Sandwiches"); BREAK;
+        CASE 7 : Write("Menu: Buffet"); BREAK;
+        DEFAULT : Write("Invalid day number");
+    END_SWITCH
+END

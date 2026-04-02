@@ -1,0 +1,30 @@
+ALGORITHME analyse_sequence
+
+VAR
+    n, total, somme, nbPair : ENTIER
+
+DEBUT
+    total ← 0
+    somme ← 0
+    nbPair ← 0
+
+    ECRIRE("Entrer les nombres (fin avec -1) : ")
+    LIRE(n)
+
+    TANT QUE n ≠ -1 FAIRE
+
+        total ← total + 1
+        somme ← somme + n
+
+        SI n % 2 = 0 ALORS
+            nbPair ← nbPair + 1
+        FINSI
+
+        LIRE(n)
+    FINTANTQUE
+
+    ECRIRE("Total numbers: ", total)
+    ECRIRE("Sum: ", somme)
+    ECRIRE("Even numbers: ", nbPair)
+
+FIN
